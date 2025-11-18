@@ -1,0 +1,5 @@
+{
+  "name": "Pianificatore Post Social",
+  "description": "Un'applicazione web simile a Planable per creare, collaborare e pianificare post per i social media. Dispone di una vista calendario, una vista feed e generazione di contenuti basata su IA tramite l'API Gemini.",
+  "requestFramePermissions": []
+}

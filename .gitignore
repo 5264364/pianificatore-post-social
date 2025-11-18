@@ -1,0 +1,25 @@
+# Dipendenze
+node_modules/
+
+# File di produzione/build
+dist/
+build/
+
+# Variabili d'ambiente (IMPORTANTE: Contengono le password)
+.env
+.env.local
+.env.*.local
+
+# Log e file di debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs
+*.log
+
+# File di sistema e IDE
+.DS_Store
+.idea
+.vscode/
+*.swp
+*.swo
